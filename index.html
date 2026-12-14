@@ -1,153 +1,211 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>HobbyBuddy</title>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icônes -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- Header -->
     <header>
-        <div class="logo">HobbyBuddy.</div>
+
+        <h2 class="logo">
+            <i class="fa-solid fa-people-group"></i>
+            Hobby<span>Buddy</span>
+        </h2>
 
         <nav>
             <a href="#accueil">Accueil</a>
             <a href="#activites">Activités</a>
-            <a href="#apropos">À propos</a>
-            <a href="#contact">Contact</a>
+            <a href="#temoignages">Témoignages</a>
         </nav>
 
-        <a href="#activites" class="join">Découvrir</a>
+        <div class="boutons-header">
+            <a href="#">Se connecter</a>
+            <a href="#">S'inscrire</a>
+        </div>
+
     </header>
 
-    <!-- HERO -->
-    <section class="hero" id="accueil">
 
-        <small>BIENVENUE SUR HOBBYBUDDY</small>
+    <main>
 
-        <h1>Discover a new hobby.</h1>
+        <!-- Première section -->
+        <section id="accueil" class="hero">
 
-        <p>
-            Découvrez différentes activités et trouvez celle
-            qui correspond à vos envies.
-        </p>
+            <div class="hero-text">
 
-        <a href="#activites" class="discover">
-            Découvrir les activités
-        </a>
+                <p class="hero-label">Communauté de loisirs</p>
 
-    </section>
+                <h1>
+                    Trouvez des personnes qui partagent
+                    <span>vos passions</span>
+                </h1>
 
-    <!-- ABOUT -->
-    <section class="about" id="apropos">
+                <p>
+                    HobbyBuddy est une plateforme qui vous permet de trouver des personnes partageant
+                     les mêmes passions,
+                     de rencontrer de nouveaux partenaires et de pratiquer vos loisirs ensemble.
+                </p>
 
-        <h2>Pourquoi HobbyBuddy ?</h2>
-
-        <p class="about-text">
-            HobbyBuddy vous permet d'explorer plusieurs loisirs,
-            de découvrir comment les pratiquer et de partager vos intérêts
-            avec d'autres passionnés.
-        </p>
-
-        <div class="about-list">
-
-            <div class="about-card">
-                <h3>Explorer</h3>
-                <p>Découvrez différents types de loisirs.</p>
             </div>
 
-            <div class="about-card">
-                <h3>Apprendre</h3>
-                <p>Découvrez comment pratiquer chaque loisir.</p>
+            <div class="hero-image">
+
+                <img
+                    src="img/Personal Interests and Hobbies That Will Improve Your Quality of Life.jpg"
+                    alt="Des amis qui jouent de la guitare">
+
             </div>
 
-            <div class="about-card">
-                <h3>Partager</h3>
-                <p>Partagez vos loisirs et vos intérêts avec les autres.</p>
+        </section>
+
+
+        <!-- Section des hobbies -->
+        <section id="activites" class="activites">
+
+            <h2>Explorez vos hobbies</h2>
+
+            <div class="cartes">
+
+                <a href="sport.html"class="carte">
+
+                    <img
+                        src="https://images.pexels.com/photos/8693694/pexels-photo-8693694.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Activité sportive">
+
+                    <div class="carte-contenu">
+
+                        <h3>Sport</h3>
+
+                        <p>
+                            Partagez votre passion pour le sport
+                            et pratiquez vos activités préférées.
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <a href="musique.html" class="carte">
+
+                    <img
+                        src="https://images.pexels.com/photos/8590962/pexels-photo-8590962.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Musique et instruments">
+
+                    <div class="carte-contenu">
+
+                        <h3>Musique</h3>
+
+                        <p>
+                            Découvrez la musique, partagez vos goûts
+                            et trouvez des passionnés.
+                        </p>
+
+                    </div>
+
+                </a>
+
+
+                <a href="jeux-video.html" class="carte">
+
+                    <img
+                        src="https://images.pexels.com/photos/7915390/pexels-photo-7915390.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        alt="Jeux vidéo">
+
+                    <div class="carte-contenu">
+
+                        <h3>Jeux vidéo</h3>
+
+                        <p>
+                            Partagez votre passion du gaming
+                            et découvrez d'autres joueurs.
+                        </p>
+
+                    </div>
+
+                </a>
+
             </div>
 
-        </div>
+        </section>
 
-    </section>
 
-    <!-- ACTIVITIES -->
-    <section class="activities" id="activites">
+        <!-- Comment ça marche -->
+        <section class="comment-ca-marche">
 
-        <div class="section-title">
-            <h2>Explorez nos activités</h2>
-            <p>Choisissez un loisir et découvrez comment le pratiquer.</p>
-        </div>
+            <h2>Comment ça marche ?</h2>
 
-        <div class="activity-list">
+            <div class="etapes">
 
-            <div class="activity">
-                <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=400" alt="Sport">
-                <div>
-                    <h3>Sport</h3>
-                    <p>Découvrez différentes activités sportives et apprenez les bases pour les pratiquer.</p>
+                <div class="etape">
+                    <h3>01. Créez un compte</h3>
+                    <p>Inscrivez-vous facilement sur HobbyBuddy.</p>
                 </div>
-                <a href="#" class="arrow">→</a>
-            </div>
 
-            <div class="activity">
-                <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=400" alt="Photographie">
-                <div>
-                    <h3>Photographie</h3>
-                    <p>Découvrez les techniques de photographie et apprenez à prendre de belles photos.</p>
+                <div class="etape">
+                    <h3>02. Choisissez vos hobbies</h3>
+                    <p>Sélectionnez les activités qui vous intéressent.</p>
                 </div>
-                <a href="#" class="arrow">→</a>
-            </div>
 
-            <div class="activity">
-                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400" alt="Dessin">
-                <div>
-                    <h3>Dessin</h3>
-                    <p>Découvrez les outils de dessin et apprenez différentes techniques créatives.</p>
+                <div class="etape">
+                    <h3>03. Trouvez des partenaires</h3>
+                    <p>Rencontrez des personnes qui partagent vos passions.</p>
                 </div>
-                <a href="#" class="arrow">→</a>
-            </div>
 
-            <div class="activity">
-                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=400" alt="Lecture">
-                <div>
-                    <h3>Lecture</h3>
-                    <p>Découvrez différents genres de livres et développez votre habitude de lecture.</p>
+                <div class="etape">
+                    <h3>04. Participez à des activités</h3>
+                    <p>Profitez de nouvelles expériences ensemble.</p>
                 </div>
-                <a href="#" class="arrow">→</a>
+
             </div>
 
-            <div class="activity">
-                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400" alt="Musique">
-                <div>
-                    <h3>Musique</h3>
-                    <p>Découvrez les instruments de musique et apprenez les premières bases.</p>
-                </div>
-                <a href="#" class="arrow">→</a>
+        </section>
+
+
+        <!-- Section inscription -->
+        <section class="inscription">
+
+            <div>
+                <h2>Prêt à vivre de nouvelles passions ?</h2>
+
+                <p>
+                    Rejoignez <strong>HobbyBuddy</strong> et faites partie
+                    d'une communauté passionnée !
+                </p>
             </div>
 
-            <div class="activity">
-                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400" alt="Programmation">
-                <div>
-                    <h3>Programmation</h3>
-                    <p>Découvrez les bases du code et apprenez à créer vos premiers projets.</p>
-                </div>
-                <a href="#" class="arrow">→</a>
-            </div>
+            <a href="#">
+                S'inscrire gratuitement
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
 
-        </div>
+        </section>
 
-    </section>
+    </main>
 
-    <!-- FOOTER -->
+
+    <!-- Footer -->
     <footer id="contact">
-        © 2026 HobbyBuddy - Tous droits réservés.
+
+        <h2 class="logo">
+            Hobby<span>Buddy</span>.
+        </h2>
+
+        <p>© 2026 HobbyBuddy. Tous droits réservés.</p>
+
     </footer>
 
 </body>
-
 </html>
